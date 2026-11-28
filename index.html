@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Завдання: допиши програму</title>
+<title>Условный оператор</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -190,7 +190,7 @@ const CODE_LINES = [
   { answer: "if x>=5:" },
   { answer: "y=x*x+2*x", indent: 1 },
   { answer: "else:" },
-  { answer: "y=x-2", indent: 1 },
+  { answer: ["y=x*x+2*x", "y=x**2+2*x"], indent: 1 },
   { text: "print('y=',y)" }
 ];
 
@@ -361,7 +361,7 @@ function renderStudent(section){
       <div class="card">
         <h2>Представся</h2>
         <label for="name-input">Ім'я та прізвище</label>
-        <input type="text" id="name-input" placeholder="Наприклад: Іван Петренко" />
+        <input type="text" id="name-input" placeholder="Наприклад: Іван Воздуханов" />
         <div style="margin-top:14px;">
           <button class="btn" id="start-btn">Почати</button>
         </div>
